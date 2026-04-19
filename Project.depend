@@ -1,0 +1,137 @@
+# depslib dependency file v1.0
+1765609766 source:c:\users\my laptop\documents\c++\test\project\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<iomanip>
+	"Trie.h"
+	"Heap.h"
+
+1765188396 c:\users\my laptop\documents\c++\test\project\include\heap.h
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765128041 c:\users\my laptop\documents\c++\test\project\include\trie.h
+	<iostream>
+	<string>
+	<vector>
+
+1765451852 source:c:\users\my laptop\documents\c++\test\project\src\trie.cpp
+	"Trie.h"
+	<iostream>
+	<string>
+	<vector>
+
+1765609897 source:c:\users\my laptop\documents\c++\test\project\src\heap.cpp
+	"Heap.h"
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765595957 source:c:\users\irfan\downloads\project\project\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<iomanip>
+	"Trie.h"
+	"Heap.h"
+
+1765595958 c:\users\irfan\downloads\project\project\include\trie.h
+	<iostream>
+	<string>
+	<vector>
+
+1765595958 c:\users\irfan\downloads\project\project\include\heap.h
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765595958 source:c:\users\irfan\downloads\project\project\src\heap.cpp
+	"Heap.h"
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765595958 source:c:\users\irfan\downloads\project\project\src\trie.cpp
+	"Trie.h"
+	<iostream>
+	<string>
+	<vector>
+
+1765627907 source:c:\users\my laptop\downloads\project (2)\project\project\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<iomanip>
+	"Trie.h"
+	"Heap.h"
+
+1765627907 c:\users\my laptop\downloads\project (2)\project\project\include\trie.h
+	<iostream>
+	<string>
+	<vector>
+
+1765627907 c:\users\my laptop\downloads\project (2)\project\project\include\heap.h
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765627907 source:c:\users\my laptop\downloads\project (2)\project\project\src\heap.cpp
+	"Heap.h"
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765627907 source:c:\users\my laptop\downloads\project (2)\project\project\src\trie.cpp
+	"Trie.h"
+	<iostream>
+	<string>
+	<vector>
+
+1765627907 source:c:\users\my laptop\documents\dsa labs\project\main.cpp
+	<iostream>
+	<vector>
+	<string>
+	<iomanip>
+	"Trie.h"
+	"Heap.h"
+
+1765627907 c:\users\my laptop\documents\dsa labs\project\include\trie.h
+	<iostream>
+	<string>
+	<vector>
+
+1765627907 c:\users\my laptop\documents\dsa labs\project\include\heap.h
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765627907 source:c:\users\my laptop\documents\dsa labs\project\src\heap.cpp
+	"Heap.h"
+	<iostream>
+	<string>
+	<vector>
+	<array>
+	<iomanip>
+
+1765627907 source:c:\users\my laptop\documents\dsa labs\project\src\trie.cpp
+	"Trie.h"
+	<iostream>
+	<string>
+	<vector>
+
